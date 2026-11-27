@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-en: "Inter Tight", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-bn: "Hind Siliguri", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --accent-lime: #D4F53C;
+    --surface-dark: #0B0B0C;
+    --surface-light: #FFFFFF;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-en);
+  }
+
+  html[lang="bn"] {
+    font-family: var(--font-bn);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.font-en {
+  font-family: var(--font-en);
+}
+
+.font-bn {
+  font-family: var(--font-bn);
+}
+
+/* Clean scrollbar hiding for horizontal campus slider while preserving keyboard/wheel scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
